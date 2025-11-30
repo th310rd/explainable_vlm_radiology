@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Data and large artifacts
+data/
+*.pth
+*.zip
+
+# Kaggle / cache
+*.log
+*.tmp
+*.cache/
